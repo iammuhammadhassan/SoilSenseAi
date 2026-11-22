@@ -731,8 +731,8 @@ selection_map = folium.Map(
         st.session_state.latitude,
         st.session_state.longitude
     ],
-    zoom_start=7,
-    tiles="CartoDB positron",
+    zoom_start=10,
+    tiles="OpenStreetMap",
     control_scale=True
 )
 
